@@ -1,0 +1,31 @@
+name: "🐛 Report Issue"
+description: "Report an issue with the registry or documentation"
+title: "[Bug]: <brief-description>"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: "Describe the issue"
+      description: "What is wrong? What did you expect to happen?"
+      placeholder: "The server entry for X has incorrect information..."
+    validations:
+      required: true
+  - type: input
+    id: server-name
+    attributes:
+      label: "Affected Server"
+      description: "Which server does this issue relate to?"
+      placeholder: "Server name or N/A"
+  - type: textarea
+    id: fix
+    attributes:
+      label: "Suggested Fix"
+      description: "If you have a suggestion for how to fix this, please share"
+      placeholder: "The install command should be..."
+  - type: input
+    id: source
+    attributes:
+      label: "Source/Reference"
+      description: "Link to any sources that support your report"
+      placeholder: "https://..."

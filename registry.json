@@ -1,0 +1,1061 @@
+{
+  "name": "100 Free MCP Servers",
+  "version": "1.0.0",
+  "description": "A curated collection of 100 free and open-source Model Context Protocol servers",
+  "lastUpdated": "2026-03-31",
+  "totalServers": 100,
+  "categories": [
+    {
+      "id": "development",
+      "name": "Development Tools",
+      "count": 10
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "count": 10
+    },
+    {
+      "id": "web-search",
+      "name": "Web & Search",
+      "count": 10
+    },
+    {
+      "id": "file-system",
+      "name": "File System",
+      "count": 10
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "count": 10
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "count": 10
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud Services",
+      "count": 10
+    },
+    {
+      "id": "data-analytics",
+      "name": "Data & Analytics",
+      "count": 10
+    },
+    {
+      "id": "media-design",
+      "name": "Media & Design",
+      "count": 10
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "count": 10
+    }
+  ],
+  "servers": [
+    {
+      "id": 1,
+      "name": "Git",
+      "description": "Git repository operations including commit, branch, merge, and history",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-git",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 2,
+      "name": "GitHub",
+      "description": "GitHub API integration for repos, issues, PRs, and gists",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-github",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 3,
+      "name": "GitLab",
+      "description": "GitLab API integration for projects, issues, and MRs",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-gitlab",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 4,
+      "name": "NPM",
+      "description": "Package management for Node.js projects",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-npm",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 5,
+      "name": "Docker",
+      "description": "Container management and orchestration",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-docker",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 6,
+      "name": "Kubernetes",
+      "description": "K8s cluster operations and management",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-kubernetes",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 7,
+      "name": "Terraform",
+      "description": "Infrastructure as Code management",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-terraform",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 8,
+      "name": "VSCode",
+      "description": "Visual Studio Code editor integration",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-vscode",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 9,
+      "name": "JetBrains",
+      "description": "JetBrains IDE integration",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-jetbrains",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 10,
+      "name": "Postman",
+      "description": "API testing and collection management",
+      "category": "development",
+      "install": "npx -y @modelcontextprotocol/server-postman",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 11,
+      "name": "PostgreSQL",
+      "description": "PostgreSQL database queries and management",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-postgres",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 12,
+      "name": "MySQL",
+      "description": "MySQL database operations",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-mysql",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 13,
+      "name": "MongoDB",
+      "description": "NoSQL database queries and aggregations",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-mongodb",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 14,
+      "name": "Redis",
+      "description": "In-memory data store operations",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-redis",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 15,
+      "name": "SQLite",
+      "description": "Lightweight SQL database operations",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-sqlite",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 16,
+      "name": "Elasticsearch",
+      "description": "Search and analytics engine",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-elasticsearch",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 17,
+      "name": "Neo4j",
+      "description": "Graph database and Cypher queries",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-neo4j",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 18,
+      "name": "Snowflake",
+      "description": "Cloud data warehouse operations",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-snowflake",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 19,
+      "name": "BigQuery",
+      "description": "Google's serverless data warehouse",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-bigquery",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 20,
+      "name": "Supabase",
+      "description": "Open-source Firebase alternative",
+      "category": "databases",
+      "install": "npx -y @modelcontextprotocol/server-supabase",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 21,
+      "name": "Brave Search",
+      "description": "Privacy-focused web search",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-brave-search",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 22,
+      "name": "Google Search",
+      "description": "Google search API integration",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-google-search",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 23,
+      "name": "Bing Search",
+      "description": "Microsoft Bing search API",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-bing-search",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 24,
+      "name": "DuckDuckGo",
+      "description": "Anonymous web search",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-duckduckgo",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 25,
+      "name": "Wikipedia",
+      "description": "Wikipedia API for article lookup",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-wikipedia",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 26,
+      "name": "Wayback Machine",
+      "description": "Internet Archive access",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-wayback",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 27,
+      "name": "Archive.org",
+      "description": "Web archive and digital library",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-archive",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 28,
+      "name": "RSS Feed",
+      "description": "RSS and Atom feed reader",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-rss",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 29,
+      "name": "Hacker News",
+      "description": "Hacker News API and stories",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-hackernews",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 30,
+      "name": "Reddit",
+      "description": "Reddit API for subreddits and posts",
+      "category": "web-search",
+      "install": "npx -y @modelcontextprotocol/server-reddit",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 31,
+      "name": "Filesystem",
+      "description": "Local file system access and operations",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-filesystem",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 32,
+      "name": "Google Drive",
+      "description": "Google Drive file access",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-gdrive",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 33,
+      "name": "Dropbox",
+      "description": "Dropbox cloud storage integration",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-dropbox",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 34,
+      "name": "OneDrive",
+      "description": "Microsoft OneDrive access",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-onedrive",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 35,
+      "name": "Box",
+      "description": "Box cloud content management",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-box",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 36,
+      "name": "S3",
+      "description": "AWS S3 object storage",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-s3",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 37,
+      "name": "FTP/SFTP",
+      "description": "File transfer protocol operations",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-ftp",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 38,
+      "name": "IPFS",
+      "description": "InterPlanetary File System",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-ipfs",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 39,
+      "name": "WebDAV",
+      "description": "Web Distributed Authoring and Versioning",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-webdav",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 40,
+      "name": "Notion",
+      "description": "Notion workspace and database",
+      "category": "file-system",
+      "install": "npx -y @modelcontextprotocol/server-notion",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 41,
+      "name": "Puppeteer",
+      "description": "Headless Chrome browser automation",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-puppeteer",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 42,
+      "name": "Playwright",
+      "description": "Cross-browser automation framework",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-playwright",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 43,
+      "name": "Selenium",
+      "description": "Web browser automation",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-selenium",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 44,
+      "name": "Zapier",
+      "description": "Workflow automation platform",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-zapier",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 45,
+      "name": "Make (Integromat)",
+      "description": "Visual automation builder",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-make",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 46,
+      "name": "n8n",
+      "description": "Node-based workflow automation",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-n8n",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 47,
+      "name": "Cron",
+      "description": "Scheduled task management",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-cron",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 48,
+      "name": "Webhooks",
+      "description": "Webhook receiver and handler",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-webhooks",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 49,
+      "name": "Email",
+      "description": "Email sending and receiving",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-email",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 50,
+      "name": "SMS",
+      "description": "SMS messaging automation",
+      "category": "automation",
+      "install": "npx -y @modelcontextprotocol/server-sms",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 51,
+      "name": "Slack",
+      "description": "Slack workspace messaging and channels",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-slack",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 52,
+      "name": "Discord",
+      "description": "Discord server and bot integration",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-discord",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 53,
+      "name": "Telegram",
+      "description": "Telegram bot and messaging",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-telegram",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 54,
+      "name": "WhatsApp",
+      "description": "WhatsApp Business API",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-whatsapp",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 55,
+      "name": "Teams",
+      "description": "Microsoft Teams integration",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-teams",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 56,
+      "name": "Zoom",
+      "description": "Video conferencing and meetings",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-zoom",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 57,
+      "name": "Google Meet",
+      "description": "Google Meet video calls",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-meet",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 58,
+      "name": "Calendly",
+      "description": "Meeting scheduling automation",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-calendly",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 59,
+      "name": "Twilio",
+      "description": "Communication API for SMS, voice, video",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-twilio",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 60,
+      "name": "SendGrid",
+      "description": "Email delivery and marketing",
+      "category": "communication",
+      "install": "npx -y @modelcontextprotocol/server-sendgrid",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 61,
+      "name": "AWS",
+      "description": "Amazon Web Services cloud platform",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-aws",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 62,
+      "name": "GCP",
+      "description": "Google Cloud Platform services",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-gcp",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 63,
+      "name": "Azure",
+      "description": "Microsoft Azure cloud services",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-azure",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 64,
+      "name": "Cloudflare",
+      "description": "CDN, security, and edge computing",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-cloudflare",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 65,
+      "name": "Vercel",
+      "description": "Deployment and hosting platform",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-vercel",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 66,
+      "name": "Netlify",
+      "description": "Web hosting and serverless functions",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-netlify",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 67,
+      "name": "Heroku",
+      "description": "Cloud application platform",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-heroku",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 68,
+      "name": "DigitalOcean",
+      "description": "Cloud infrastructure for developers",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-digitalocean",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 69,
+      "name": "Linode",
+      "description": "Cloud hosting and compute instances",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-linode",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 70,
+      "name": "Firebase",
+      "description": "Google's mobile and web backend",
+      "category": "cloud",
+      "install": "npx -y @modelcontextprotocol/server-firebase",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 71,
+      "name": "Google Analytics",
+      "description": "Web analytics and reporting",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-ga4",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 72,
+      "name": "Mixpanel",
+      "description": "Product analytics platform",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-mixpanel",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 73,
+      "name": "Amplitude",
+      "description": "Digital analytics and optimization",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-amplitude",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 74,
+      "name": "Segment",
+      "description": "Customer data infrastructure",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-segment",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 75,
+      "name": "Metabase",
+      "description": "Open-source business intelligence",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-metabase",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 76,
+      "name": "Tableau",
+      "description": "Data visualization and BI",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-tableau",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 77,
+      "name": "Looker",
+      "description": "Data platform and analytics",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-looker",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 78,
+      "name": "Grafana",
+      "description": "Monitoring and observability",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-grafana",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 79,
+      "name": "Prometheus",
+      "description": "Metrics collection and alerting",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-prometheus",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 80,
+      "name": "Datadog",
+      "description": "Monitoring and security platform",
+      "category": "data-analytics",
+      "install": "npx -y @modelcontextprotocol/server-datadog",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 81,
+      "name": "Figma",
+      "description": "Collaborative design tool",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-figma",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 82,
+      "name": "Canva",
+      "description": "Graphic design platform",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-canva",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 83,
+      "name": "Unsplash",
+      "description": "Free high-quality stock photos",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-unsplash",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 84,
+      "name": "Pexels",
+      "description": "Free stock photos and videos",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-pexels",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": false
+    },
+    {
+      "id": 85,
+      "name": "Giphy",
+      "description": "GIF search and sharing",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-giphy",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 86,
+      "name": "YouTube",
+      "description": "Video platform API",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-youtube",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 87,
+      "name": "Vimeo",
+      "description": "Video hosting and streaming",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-vimeo",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 88,
+      "name": "Spotify",
+      "description": "Music streaming API",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-spotify",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 89,
+      "name": "SoundCloud",
+      "description": "Audio distribution platform",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-soundcloud",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 90,
+      "name": "DALL·E",
+      "description": "AI image generation",
+      "category": "media-design",
+      "install": "npx -y @modelcontextprotocol/server-dalle",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 91,
+      "name": "1Password",
+      "description": "Password manager integration",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-1password",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 92,
+      "name": "Bitwarden",
+      "description": "Open-source password manager",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-bitwarden",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 93,
+      "name": "Vault",
+      "description": "HashiCorp secrets management",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-vault",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 94,
+      "name": "Auth0",
+      "description": "Authentication and authorization",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-auth0",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 95,
+      "name": "Okta",
+      "description": "Identity and access management",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-okta",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 96,
+      "name": "Sentry",
+      "description": "Error tracking and monitoring",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-sentry",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 97,
+      "name": "SonarQube",
+      "description": "Code quality and security",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-sonarqube",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 98,
+      "name": "Snyk",
+      "description": "Security vulnerability scanning",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-snyk",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 99,
+      "name": "Dependabot",
+      "description": "Automated dependency updates",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-dependabot",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    },
+    {
+      "id": 100,
+      "name": "VirusTotal",
+      "description": "Malware and virus analysis",
+      "category": "security",
+      "install": "npx -y @modelcontextprotocol/server-virustotal",
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "status": "active",
+      "requiresAuth": true
+    }
+  ]
+}

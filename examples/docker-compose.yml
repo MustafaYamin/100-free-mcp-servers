@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  # PostgreSQL MCP Server
+  postgres-mcp:
+    image: mcp/postgres:latest
+    environment:
+      DATABASE_URL: postgresql://user:password@host:5432/database
+    stdin_open: true
+    tty: true
+
+  # Redis MCP Server
+  redis-mcp:
+    image: mcp/redis:latest
+    environment:
+      REDIS_URL: redis://localhost:6379
+    stdin_open: true
+    tty: true
+
+  # Puppeteer MCP Server (browser automation)
+  puppeteer-mcp:
+    image: mcp/puppeteer:latest
+    stdin_open: true
+    tty: true
+
+  # Brave Search MCP Server
+  brave-search-mcp:
+    image: mcp/brave-search:latest
+    environment:
+      BRAVE_API_KEY: ${BRAVE_API_KEY}
+    stdin_open: true
+    tty: true
+
+# Usage:
+# 1. Set your environment variables in a .env file
+# 2. Run: docker-compose run --rm postgres-mcp
+# 3. Configure your MCP client to use Docker command:
+#    {
+#      "command": "docker",
+#      "args": ["run", "-i", "--rm", "mcp/postgres:latest"]
+#    }

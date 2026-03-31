@@ -1,0 +1,75 @@
+name: "🚀 Add New MCP Server"
+description: "Suggest a new MCP server to add to the registry"
+title: "[Server Request]: <server-name>"
+labels: ["enhancement", "server-request"]
+body:
+  - type: input
+    id: server-name
+    attributes:
+      label: "Server Name"
+      description: "What is the name of the MCP server?"
+      placeholder: "e.g., My Awesome Server"
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: "Repository URL"
+      description: "Link to the server's GitHub repository or documentation"
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category"
+      description: "Which category does this server belong to?"
+      options:
+        - Development Tools
+        - Databases
+        - Web & Search
+        - File System
+        - Automation
+        - Communication
+        - Cloud Services
+        - Data & Analytics
+        - Media & Design
+        - Security
+        - Other (specify)
+    validations:
+      required: true
+  - type: input
+    id: install-command
+    attributes:
+      label: "Installation Command"
+      description: "How do users install this server?"
+      placeholder: "npx -y @scope/server-name"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description"
+      description: "Briefly describe what this server does"
+      placeholder: "This server allows you to..."
+    validations:
+      required: true
+  - type: dropdown
+    id: is-free
+    attributes:
+      label: "Is this server free/open-source?"
+      options:
+        - "Yes, completely free"
+        - "Yes, has a free tier"
+        - "No, paid only"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Verification"
+      options:
+        - label: "I have verified this server works with MCP"
+          required: true
+        - label: "This server is not already in the registry"
+          required: true

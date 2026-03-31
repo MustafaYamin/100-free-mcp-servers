@@ -1,0 +1,28 @@
+{
+  "name": "100-free-mcp-servers",
+  "version": "1.0.0",
+  "description": "A curated collection of 100 free and open-source Model Context Protocol servers",
+  "author": "MustafaYamin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MustafaYamin/100-free-mcp-servers"
+  },
+  "bugs": {
+    "url": "https://github.com/MustafaYamin/100-free-mcp-servers/issues"
+  },
+  "homepage": "https://github.com/MustafaYamin/100-free-mcp-servers#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "llm",
+    "servers",
+    "integration",
+    "automation"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "summary": "node scripts/summary.js"
+  }
+}
