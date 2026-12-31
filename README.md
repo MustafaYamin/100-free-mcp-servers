@@ -1,6 +1,6 @@
 # 100 Free MCP Servers
 
-A curated collection of **100 free and open-source Model Context Protocol (MCP) servers** to extend your AI assistant's capabilities.
+A curated collection of **101 free and open-source Model Context Protocol (MCP) servers** to extend your AI assistant's capabilities.
 
 ## 📖 Table of Contents
 
@@ -115,6 +115,7 @@ Add to `claude_desktop_config.json`:
 | 28 | **RSS Feed** | RSS/Atom feeds | `npx -y @modelcontextprotocol/server-rss` |
 | 29 | **Hacker News** | HN API | `npx -y @modelcontextprotocol/server-hackernews` |
 | 30 | **Reddit** | Reddit API | `npx -y @modelcontextprotocol/server-reddit` |
+| 101 | The **[Jobs API](https://github.com/thejobsapi/mcp-server)** | Search a US job sample without a key | `npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp` |
 
 ### 📁 File System
 

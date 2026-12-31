@@ -1,9 +1,9 @@
 {
   "name": "100 Free MCP Servers",
   "version": "1.0.0",
-  "description": "A curated collection of 100 free and open-source Model Context Protocol servers",
-  "lastUpdated": "2026-03-31",
-  "totalServers": 100,
+  "description": "A curated collection of 101 free and open-source Model Context Protocol servers",
+  "lastUpdated": "2026-12-30",
+  "totalServers": 101,
   "categories": [
     {
       "id": "development",
@@ -18,7 +18,7 @@
     {
       "id": "web-search",
       "name": "Web & Search",
-      "count": 10
+      "count": 11
     },
     {
       "id": "file-system",
@@ -1056,6 +1056,16 @@
       "repository": "https://github.com/modelcontextprotocol/servers",
       "status": "active",
       "requiresAuth": true
+    },
+    {
+      "id": 101,
+      "name": "The Jobs API",
+      "description": "Search a free US job sample by title, city and remote status without a key",
+      "category": "web-search",
+      "install": "npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp",
+      "repository": "https://github.com/thejobsapi/mcp-server",
+      "status": "active",
+      "requiresAuth": false
     }
   ]
 }
